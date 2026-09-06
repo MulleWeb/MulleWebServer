@@ -1,10 +1,10 @@
-### 0.2.0
+## 0.2.0
 
-Support CMake add_subdirectory consumers via target-based dependency linking
-* dependency libraries are resolved as CMake targets and exported transitively
-* all-load (whole-archive) dependencies are propagated with LINK_LIBRARY:WHOLE_ARCHIVE
+
+feature: support CMake `add_subdirectory` consumers via target-based dependency linking
+
+* dependency libraries are now resolved as CMake targets and exported transitively, so a single ``target_link_libraries(app` PRIVATE MulleWebServer)` links all required dependencies when embedding via `add_subdirectory`
+* all-load (whole-archive) dependencies are propagated with `LINK_LIBRARY:WHOLE_ARCHIVE` to preserve force-load/startup semantics
+* all-load link lists are deduplicated and private link targets are scoped with PRIVATE
+* MulleFoundation is now registered in the runtime category-dependency table
 * source files now carry the standard mulle-kybernetiK license header
-
-### 0.1.1
-
-Various small improvements
