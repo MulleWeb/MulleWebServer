@@ -1,12 +1,12 @@
 {
    "name" : "MulleWebServer",
-   "version" : "0.1.1",
+   "version" : "0.2.0",
    "description" : "🤽🏻‍♂️ Web Server based on civetweb for mulle-objc",
    "keywords" : [],
    "license" : "BSD-3-Clause",
    "repo" : "MulleWeb/MulleWebServer",
    "src" : [
-      "asset/dox/TOC.md",
+      "asset/dox/api/toc/index.md",
       "src/generic/import-private.h",
       "src/generic/import.h",
       "src/MulleCivetWebServer+OS.h",
