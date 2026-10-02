@@ -3,11 +3,13 @@
    {
       description="🤽🏻‍♂️ Web Server based on civetweb for mulle-objc";
       domain="github";
+      language="c";
+      dialect="objc";
       name="MulleWebServer";
       user="MulleWeb";
       repo="MulleWebServer";
       homepage="https://github.com/MulleWeb/MulleWebServer";
-       version="0.2.0";
+      version="0.2.1";
       license="BSD-3-Clause";
    };
    dependencies =
@@ -27,14 +29,6 @@
          repo="MulleObjCJSMNFoundation";
          url="https://github.com/MulleWeb/MulleObjCJSMNFoundation";
          user="MulleWeb";
-      },
-      {
-         description="💍 Umbrella library for the MulleFoundation";
-         domain="github";
-         name="MulleFoundation";
-         repo="MulleFoundation";
-         url="https://github.com/MulleFoundation/MulleFoundation";
-         user="MulleFoundation";
       },
       {
          description="📒 Lists mulle-objc runtime information contained in executables.";

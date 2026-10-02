@@ -115,7 +115,6 @@ Install the requirements:
 |----------------------------------------------|-----------------------
 | [MulleCivetWeb](https://github.com/MulleWeb/MulleCivetWeb)             | 🦊 HTTP Server for mulle-objc
 | [MulleObjCJSMNFoundation](https://github.com/MulleWeb/MulleObjCJSMNFoundation)             | 🌼 JSON support for mulle-objc
-| [MulleFoundation](https://github.com/MulleFoundation/MulleFoundation)             | 💍 Umbrella library for the MulleFoundation
 | [mulle-objc-list](https://github.com/mulle-objc/mulle-objc-list)             | 📒 Lists mulle-objc runtime information contained in executables.
 
 Download the latest [tar](https://github.com/MulleWeb/MulleWebServer/archive/refs/tags/latest.tar.gz) or [zip](https://github.com/MulleWeb/MulleWebServer/archive/refs/tags/latest.zip) archive and unpack it.
