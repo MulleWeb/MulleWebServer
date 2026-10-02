@@ -1,6 +1,6 @@
 {
    "name" : "MulleWebServer",
-   "version" : "0.2.0",
+   "version" : "0.2.1",
    "description" : "🤽🏻‍♂️ Web Server based on civetweb for mulle-objc",
    "keywords" : [],
    "license" : "BSD-3-Clause",
@@ -28,8 +28,6 @@
    ],
    "dependencies" : {
       "MulleWeb/MulleCivetWeb": "*",
-      "MulleWeb/MulleObjCJSMNFoundation": "*",
-      "MulleFoundation/MulleFoundation": "*",
-      "mulle-objc/mulle-objc-list": "*"
+      "mulle-objc/mulle-objc-tools": "*"
    }
 }
