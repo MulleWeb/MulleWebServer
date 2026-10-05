@@ -3,7 +3,7 @@
 ## 1. Introduction & Purpose
 
 **MulleWebServer** is a small, experimental web server library for
-`mulle-objc`, written on top of the MulleFoundation and the
+`mulle-objc`, written on top of the
 [MulleCivetWeb](https://github.com/MulleWeb/MulleCivetWeb) HTTP server.
 
 It provides two things that are not in `MulleCivetWeb` itself:
@@ -58,8 +58,8 @@ All signatures below are copied verbatim from the public headers in `src/`.
 This is the umbrella header. It imports `MulleWebHandler.h` and
 `MulleCivetWebServer+OS.h`, and defines the library version API.
 
-- **`#define MULLE_WEB_SERVER_VERSION ((0UL << 20) | (2 << 8) | 0)`**
-  - Encoded major.minor.patch version (currently 0.2.0).
+- **`#define MULLE_WEB_SERVER_VERSION ((0UL << 20) | (2 << 8) | 1)`**
+  - Encoded major.minor.patch version (currently 0.2.1).
 
 - **Version accessors** (all declared `static inline`, plus one `extern`):
   ```
@@ -388,14 +388,14 @@ int   main( void)
 Direct `mulle-sde` dependencies (from `.mulle/etc/sourcetree/config`):
 
 - `MulleCivetWeb` — HTTP server, request/response classes, `MulleCivetWebServer` (the web serving engine)
-- `MulleObjCJSMNFoundation` — JSON support for mulle-objc
-- `MulleFoundation` — umbrella library for the MulleFoundation (string/dictionary, plist printing)
-- `mulle-objc-list` — lists mulle-objc runtime information (no-header, no-import, no-link build dependency)
+- `mulle-objc-tools` — lists mulle-objc runtime information (no-header, no-import, no-link build dependency)
 
 ## 8. Shortcut
 
-The previous `index.md` was committed in `a1d1cc7` (2026-09-05); there have been
-no public header changes since that commit. This revision replaces an earlier
+The previous `index.md` was committed in `e5f6dda` (2026-09-07); since then the
+version was bumped to 0.2.1 and the unused `MulleFoundation` and
+`MulleObjCJSMNFoundation` dependencies were dropped (the `mulle-objc-list` build
+dependency was renamed to `mulle-objc-tools`). This revision replaces an earlier
 version that documented nonexistent API (a `MulleWebServer` class with
 `addRoute:`/`addMiddleware:`/block handlers); the true public surface lives in
 `MulleWebHandler.h`, `MulleCivetWebServer+OS.h`, and the version API in
