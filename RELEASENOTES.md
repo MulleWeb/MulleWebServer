@@ -1,6 +1,7 @@
 ### 0.2.1
 
 
+
 * document that MulleFoundation and MulleObjCJSMNFoundation are no longer dependencies
 * note the mulle-objc-list build dependency renamed to mulle-objc-tools
 * update documented version to 0.2.1
