@@ -9,7 +9,6 @@
       user="MulleWeb";
       repo="MulleWebServer";
       homepage="https://github.com/MulleWeb/MulleWebServer";
-      version="0.2.1";
       license="BSD-3-Clause";
    };
    dependencies =
@@ -23,19 +22,11 @@
          user="MulleWeb";
       },
       {
-         description="🌼 JSON support for mulle-objc";
-         domain="github";
-         name="MulleObjCJSMNFoundation";
-         repo="MulleObjCJSMNFoundation";
-         url="https://github.com/MulleWeb/MulleObjCJSMNFoundation";
-         user="MulleWeb";
-      },
-      {
          description="📒 Lists mulle-objc runtime information contained in executables.";
          domain="github";
-         name="mulle-objc-list";
-         repo="mulle-objc-list";
-         url="https://github.com/mulle-objc/mulle-objc-list";
+         name="mulle-objc-tools";
+         repo="mulle-objc-tools";
+         url="https://github.com/mulle-objc/mulle-objc-tools";
          user="mulle-objc";
       }
    );
