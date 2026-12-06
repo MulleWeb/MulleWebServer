@@ -90,7 +90,7 @@ int  main( void)
 
 ## Add
 
-Use [mulle-sde](//github.com/mulle-sde) to add MulleWebServer to your project:
+Use [mulle-sde](https://mulle-sde.github.io/) to add MulleWebServer to your project:
 
 ``` sh
 mulle-sde add github:MulleWeb/MulleWebServer
@@ -100,7 +100,7 @@ mulle-sde add github:MulleWeb/MulleWebServer
 
 ### Install with mulle-sde
 
-Use [mulle-sde](//github.com/mulle-sde) to build and install MulleWebServer and all dependencies:
+Use [mulle-sde](https://mulle-sde.github.io/) to build and install MulleWebServer and all dependencies:
 
 ``` sh
 mulle-sde install --prefix /usr/local \
