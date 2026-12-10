@@ -2,27 +2,7 @@
 
 
 
-
-
-
-
-* document that MulleFoundation and MulleObjCJSMNFoundation are no longer dependencies
-* note the mulle-objc-list build dependency renamed to mulle-objc-tools
-* update documented version to 0.2.1
-
-
-
-
-* document that MulleFoundation and MulleObjCJSMNFoundation are no longer dependencies
-* note the mulle-objc-list build dependency renamed to mulle-objc-tools
-* update documented version to 0.2.1
-
-
-
-
-* MulleWebServer no longer imports or links MulleFoundation or MulleObjCJSMNFoundation
-* removed the runtime version checks for both libraries
-* consumers no longer need either library installed to build against MulleWebServer
+* Point the mulle-sde references to the project site instead of GitHub
 
 ## 0.2.0
 
