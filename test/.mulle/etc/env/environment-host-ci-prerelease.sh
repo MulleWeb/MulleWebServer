@@ -53,6 +53,24 @@ export MULLE_CIVET_WEB_BRANCH="prerelease"
 
 
 #
+# MulleCurl nodetype: ${MULLE_CURL_NODETYPE:-tar}
+#
+export MULLE_CURL_NODETYPE="git"
+
+
+#
+# MulleCurl url: ${MULLE_CURL_URL:-https://github.com/MulleWeb/MulleCurl/archive/${MULLE_TAG}.tar.gz}
+#
+export MULLE_CURL_URL="https://github.com/MulleWeb/MulleCurl.git"
+
+
+#
+# MulleCurl branch: ${MULLE_CURL_BRANCH}
+#
+export MULLE_CURL_BRANCH="prerelease"
+
+
+#
 # MulleFoundation nodetype: ${MULLE_FOUNDATION_NODETYPE:-tar}
 #
 export MULLE_FOUNDATION_NODETYPE="git"
@@ -107,6 +125,78 @@ export MULLE_OBJC_BRANCH="prerelease"
 
 
 #
+# MulleObjCHTTPFoundation nodetype: ${MULLE_OBJC_HTTP_FOUNDATION_NODETYPE:-tar}
+#
+export MULLE_OBJC_HTTP_FOUNDATION_NODETYPE="git"
+
+
+#
+# MulleObjCHTTPFoundation url: ${MULLE_OBJC_HTTP_FOUNDATION_URL:-https://github.com/MulleWeb/MulleObjCHTTPFoundation/archive/${MULLE_TAG}.tar.gz}
+#
+export MULLE_OBJC_HTTP_FOUNDATION_URL="https://github.com/MulleWeb/MulleObjCHTTPFoundation.git"
+
+
+#
+# MulleObjCHTTPFoundation branch: ${MULLE_OBJC_HTTP_FOUNDATION_BRANCH}
+#
+export MULLE_OBJC_HTTP_FOUNDATION_BRANCH="prerelease"
+
+
+#
+# MulleObjCInetFoundation nodetype: ${MULLE_OBJC_INET_FOUNDATION_NODETYPE:-tar}
+#
+export MULLE_OBJC_INET_FOUNDATION_NODETYPE="git"
+
+
+#
+# MulleObjCInetFoundation url: ${MULLE_OBJC_INET_FOUNDATION_URL:-https://github.com/MulleWeb/MulleObjCInetFoundation/archive/${MULLE_TAG}.tar.gz}
+#
+export MULLE_OBJC_INET_FOUNDATION_URL="https://github.com/MulleWeb/MulleObjCInetFoundation.git"
+
+
+#
+# MulleObjCInetFoundation branch: ${MULLE_OBJC_INET_FOUNDATION_BRANCH}
+#
+export MULLE_OBJC_INET_FOUNDATION_BRANCH="prerelease"
+
+
+#
+# MulleObjCJSMNFoundation nodetype: ${MULLE_OBJC_JSMN_FOUNDATION_NODETYPE:-tar}
+#
+export MULLE_OBJC_JSMN_FOUNDATION_NODETYPE="git"
+
+
+#
+# MulleObjCJSMNFoundation url: ${MULLE_OBJC_JSMN_FOUNDATION_URL:-https://github.com/MulleWeb/MulleObjCJSMNFoundation/archive/${MULLE_TAG}.tar.gz}
+#
+export MULLE_OBJC_JSMN_FOUNDATION_URL="https://github.com/MulleWeb/MulleObjCJSMNFoundation.git"
+
+
+#
+# MulleObjCJSMNFoundation branch: ${MULLE_OBJC_JSMN_FOUNDATION_BRANCH}
+#
+export MULLE_OBJC_JSMN_FOUNDATION_BRANCH="prerelease"
+
+
+#
+# MulleWebClient nodetype: ${MULLE_WEB_CLIENT_NODETYPE:-tar}
+#
+export MULLE_WEB_CLIENT_NODETYPE="git"
+
+
+#
+# MulleWebClient url: ${MULLE_WEB_CLIENT_URL:-https://github.com/MulleWeb/MulleWebClient/archive/${MULLE_TAG}.tar.gz}
+#
+export MULLE_WEB_CLIENT_URL="https://github.com/MulleWeb/MulleWebClient.git"
+
+
+#
+# MulleWebClient branch: ${MULLE_WEB_CLIENT_BRANCH}
+#
+export MULLE_WEB_CLIENT_BRANCH="prerelease"
+
+
+#
 # MulleWebFoundation nodetype: ${MULLE_WEB_FOUNDATION_NODETYPE:-tar}
 #
 export MULLE_WEB_FOUNDATION_NODETYPE="git"
@@ -140,6 +230,24 @@ export MULLE_WEB_SERVER_URL="https://github.com/MulleWeb/MulleWebServer.git"
 # MulleWebServer branch: ${MULLE_WEB_SERVER_BRANCH}
 #
 export MULLE_WEB_SERVER_BRANCH="prerelease"
+
+
+#
+# MulleZlib nodetype: ${MULLE_ZLIB_NODETYPE:-tar}
+#
+export MULLE_ZLIB_NODETYPE="git"
+
+
+#
+# MulleZlib url: ${MULLE_ZLIB_URL:-https://github.com/MulleWeb/MulleZlib/archive/${MULLE_TAG}.tar.gz}
+#
+export MULLE_ZLIB_URL="https://github.com/MulleWeb/MulleZlib.git"
+
+
+#
+# MulleZlib branch: ${MULLE_ZLIB_BRANCH}
+#
+export MULLE_ZLIB_BRANCH="prerelease"
 
 
 #
