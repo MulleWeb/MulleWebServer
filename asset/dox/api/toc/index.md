@@ -390,13 +390,20 @@ Direct `mulle-sde` dependencies (from `.mulle/etc/sourcetree/config`):
 - `MulleCivetWeb` — HTTP server, request/response classes, `MulleCivetWebServer` (the web serving engine)
 - `mulle-objc-tools` — lists mulle-objc runtime information (no-header, no-import, no-link build dependency)
 
+The generated version check `src/reflect/_MulleWebServer-versioncheck.h` pins the
+minimum acceptable `MulleCivetWeb` version to `MULLE_CIVET_WEB_VERSION_MIN`
+`((0UL << 20) | (17 << 8) | 20)` (0.17.20); builds against an older
+`MulleCivetWeb` are rejected at compile time.
+
 ## 8. Shortcut
 
 The previous `index.md` was committed in `e5f6dda` (2026-09-07); since then the
 version was bumped to 0.2.1 and the unused `MulleFoundation` and
 `MulleObjCJSMNFoundation` dependencies were dropped (the `mulle-objc-list` build
-dependency was renamed to `mulle-objc-tools`). This revision replaces an earlier
-version that documented nonexistent API (a `MulleWebServer` class with
+dependency was renamed to `mulle-objc-tools`). This revision also raises the
+minimum `MulleCivetWeb` version required by the generated version check to
+0.17.20. This document replaces an earlier version that documented nonexistent
+API (a `MulleWebServer` class with
 `addRoute:`/`addMiddleware:`/block handlers); the true public surface lives in
 `MulleWebHandler.h`, `MulleCivetWebServer+OS.h`, and the version API in
 `MulleWebServer.h`.
