@@ -1,6 +1,6 @@
 cmake_minimum_required( VERSION 3.13...99.99)
 
-project( MulleWebServer VERSION 0.2.1 LANGUAGES C)
+project( MulleWebServer VERSION 0.2.2 LANGUAGES C)
 
 
 

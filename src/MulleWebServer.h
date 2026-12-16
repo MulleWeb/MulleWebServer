@@ -41,7 +41,7 @@
  *
  *  version:  major, minor, patch
  */
-#define MULLE_WEB_SERVER_VERSION  ((0UL << 20) | (2 << 8) | 1)
+#define MULLE_WEB_SERVER_VERSION  ((0UL << 20) | (2 << 8) | 2)
 
 
 static inline unsigned int   MulleWebServer_get_version_major( void)
